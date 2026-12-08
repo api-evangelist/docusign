@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DocuSign helps organizations connect and automate how they prepare, sign, act on, and manage agreements. As part of the DocuSign Agreement Cloud, DocuSign offers eSignature, the world's.
+DocuSign provides electronic signature and agreement cloud services that enable organizations to automate and manage the entire agreement lifecycle. Its platform offers APIs for eSignature, Notary, CLM, and various workflow and AI-powered features, allowing developers to embed signing, document generation, and contract management into applications.
 
 **Areas:** E-Signature · DocuSign · Agreements · Contracts · Digital Transaction Management · Documents · Contract Lifecycle Management · Contract Management
 
@@ -72,10 +72,10 @@ DocuSign helps organizations connect and automate how they prepare, sign, act on
 
 Everything profiled for Docusign is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/docusign/](https://apis.io/providers/docusign/)** — or go straight to one of the APIs or properties below.
 
-### APIs (133)
+### APIs (151)
 
 - [Docusign Web Forms API](https://apis.io/apis/docusign/docusign-web-forms-api/) — The Docusign Web Forms API facilitates generating semantic HTML forms around everyday contracts. It enables developers to embed and prefill forms from the…
-- [Docusign Notary API](https://apis.io/apis/docusign/docusign-notary-api/) — The Docusign Notary API enables developers to manage remote online notary tasks programmatically. It provides capabilities for sending signature requests to…
+- [Docusign Notary API](https://apis.io/apis/docusign/docusign-notary-api/) — Docusign eNotary makes the notarization process fully digital for senders, signers, and notaries. It enables a notary public to act as an in-person witness…
 - [Docusign Navigator API](https://apis.io/apis/docusign/docusign-navigator-api/) — The Docusign Navigator API offers developers access to AI-extracted data from the Navigator smart agreement repository. It provides capabilities to analyze…
 - [Docusign CLM API](https://apis.io/apis/docusign/docusign-clm-api/) — The Docusign CLM API enables developers to integrate contract lifecycle management workflow, document generation, and document management into Salesforce…
 - [Docusign Connected Fields API](https://apis.io/apis/docusign/docusign-connected-fields-api/) — The Docusign Connected Fields API enables developers to validate envelope field data programmatically. It allows integration with extension apps to verify…
@@ -191,18 +191,36 @@ Everything profiled for Docusign is published on APIs.io rather than in this rep
 - [Docusign WorkflowTrigger API](https://apis.io/apis/docusign/docusign-workflowtrigger-api/) — Method to trigger a workflow.
 - [Docusign WorkspaceItems API](https://apis.io/apis/docusign/docusign-workspaceitems-api/) — The WorkspaceItems resource provides methods that allow you to manage workspace items.
 - [Docusign Workspaces API](https://apis.io/apis/docusign/docusign-workspaces-api/) — The Docusign Workspaces API allows developers to create, manage, and integrate Docusign Workspaces into their own applications, enabling structured, secure,…
+- [Docusign Account Signatures API](https://apis.io/apis/docusign/docusign-accountsignatures-api/) — In certain countries, stamps are used to certify documents. This resource provides methods to manage stamps available in your account. To use these…
+- [Docusign Authorizations API](https://apis.io/apis/docusign/docusign-authorizations-api/) — A user authorization is created to share access between users on the same account. One user can be given access to sign, manage, or send on behalf of…
+- [Docusign BCC Email Archive API](https://apis.io/apis/docusign/docusign-bccemailarchive-api/) — You can configure automatic archiving of emails sent from all of your Docusign accounts. For more information, see [Email Archive…
+- [Docusign Bulk Send API](https://apis.io/apis/docusign/docusign-bulksend-api/) — You can use bulk send lists send documents to a large number of recipients on a recurring basis. You can use a bulk send list to send up to 1,000 copies at…
+- [Docusign Document Generation API](https://apis.io/apis/docusign/docusign-documentgeneration-api/) — [Document generation][webapp support page] enables you to create reusable templates with professionally formatted documents that include personalized data.…
+- [Docusign Envelope Publish API](https://apis.io/apis/docusign/docusign-envelopepublish-api/) — The EnvelopePublish resource provides a method for submitting existing envelopes to a webhook using an ad hoc Connect configuration. See the [Connect…
+- [Docusign Envelope Shares API](https://apis.io/apis/docusign/docusign-envelopeshares-api/) — The EnvelopeShares API from Docusign — 3 operation(s) for envelopeshares.
+- [Docusign Envelope Transfer Rules API](https://apis.io/apis/docusign/docusign-envelopetransferrules-api/) — Envelope transfer rules enable administrators to transfer envelopes and templates from user to another. For example, you might do this when an employee…
+- [Docusign Envelope Workflow Definition API](https://apis.io/apis/docusign/docusign-envelopeworkflowdefinition-api/) — Describes the workflow for an envelope or template. These methods enable you to use the [scheduled…
+- [Docusign Favorite Templates API](https://apis.io/apis/docusign/docusign-favoritetemplates-api/) — The FavoriteTemplates resource enables you to get, add, and remove favorite templates. ### Related topics - [Common API Tasks: Working With Favorite…
+- [Docusign Notary Jurisdiction API](https://apis.io/apis/docusign/docusign-notaryjurisdiction-api/) — Creating, updating, and deleting notary jurisdiction objects.
+- [Docusign Services API](https://apis.io/apis/docusign/docusign-services-api/) — The Services resource provides a method that allow you to retrieve the available service versions.
+- [Docusign Tabs Blob API](https://apis.io/apis/docusign/docusign-tabsblob-api/) — This resource has been deprecated.
+- [Docusign Billing API](https://apis.io/apis/docusign/docusign-billing-api/) — The billing API from Docusign, for billing.
+- [Docusign Connect API](https://apis.io/apis/docusign/docusign-connect-api/) — The connect API from Docusign, for connect.
+- [Docusign Diagnostics API](https://apis.io/apis/docusign/docusign-diagnostics-api/) — The diagnostics API from Docusign, for diagnostics.
+- [Docusign Trust Service Providers API](https://apis.io/apis/docusign/docusign-trustserviceproviders-api/) — The trustServiceProviders API from Docusign, for trustserviceproviders.
+- [Docusign Uncategorized API](https://apis.io/apis/docusign/docusign-uncategorized-api/) — The uncategorized API from Docusign, for uncategorized.
 - [Docusign Billing Plans API](https://apis.io/apis/docusign/docusign-billing-plans-api/) — The Billing resource provides methods that allow you to manage the billing plans,associated with an account.
 - [Docusign Cloud Storage API](https://apis.io/apis/docusign/docusign-cloud-storage-api/) — The CloudStorage resource provides methods that allow you to list files stored on your cloud storage provider.
-- [Docusign Custom Tabs API](https://apis.io/apis/docusign/docusign-custom-tabs-api/) — The CustomTabs resource provides methods that allow you create and manage custom tabs based on the existing DocuSign tabs.
+- [Docusign Custom Tabs API](https://apis.io/apis/docusign/docusign-custom-tabs-api/) — The CustomTabs resource provides methods that allow you create and manage custom tabs based on the existing DocuSign tabs. You can create a tab with…
 - [Docusign Form Groups API](https://apis.io/apis/docusign/docusign-form-groups-api/) — With the appropriate permissions, form administrators at your company can create form groups, or curated set of forms gathered from the association **form…
-- [Docusign Form Libraries API](https://apis.io/apis/docusign/docusign-form-libraries-api/) — The Form Libraries API from Docusign — 2 operation(s) for form libraries.
+- [Docusign Form Libraries API](https://apis.io/apis/docusign/docusign-form-libraries-api/) — The Form Libraries API from Docusign, for form libraries.
 - [Docusign Group Users API](https://apis.io/apis/docusign/docusign-group-users-api/) — The GroupUsers resource provides methods that allow you to manage the users in a group.
 - [Docusign Identity Providers API](https://apis.io/apis/docusign/docusign-identity-providers-api/) — Methods to get a list of identity providers.
-- [Docusign Identity Verifications API](https://apis.io/apis/docusign/docusign-identity-verifications-api/) — The Identity Verifications API from Docusign — 1 operation(s) for identity verifications.
+- [Docusign Identity Verifications API](https://apis.io/apis/docusign/docusign-identity-verifications-api/) — The Identity Verifications API from Docusign, for identity verifications.
 - [Docusign Property Types API](https://apis.io/apis/docusign/docusign-property-types-api/) — In the console, these are the values that can appear on a room's **Details** tab in the **Property type** field.
 - [Docusign Reserved Domains API](https://apis.io/apis/docusign/docusign-reserved-domains-api/) — Methods to get a list of reserved domains.
 - [Docusign Room Templates API](https://apis.io/apis/docusign/docusign-room-templates-api/) — You can use a room template to set the transaction side and task lists for rooms. For example, a broker can create a room template for agents to use. You…
-- [Docusign Task Statuses API](https://apis.io/apis/docusign/docusign-task-statuses-api/) — The Task Statuses API from Docusign — 1 operation(s) for task statuses.
+- [Docusign Task Statuses API](https://apis.io/apis/docusign/docusign-task-statuses-api/) — The Task Statuses API from Docusign, for task statuses.
 - [Docusign User Export API](https://apis.io/apis/docusign/docusign-user-export-api/) — Methods for exporting a user list.
 - [Docusign User Profiles API](https://apis.io/apis/docusign/docusign-user-profiles-api/) — The UserProfiles resource provides methods that allow you to manage a user's profile.
 - [Docusign Workflow Instance Management API](https://apis.io/apis/docusign/docusign-workflow-instance-management-api/) — Methods to get information about workflow instances.
@@ -268,36 +286,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Docusign Agentic Access](https://apis.io/agentic-access/docusign/docusign-agentic-access/)
 
-#### JSON Schema (48)
+#### JSON Schema (126)
 
 The data models the API reads and writes.
 
+- [accountBillingPlanResponse](https://apis.io/schemas/docusign/docusign-account-billing-plan-response/)
+- [accountIdentityVerificationResponse](https://apis.io/schemas/docusign/docusign-account-identity-verification-response/)
+- [accountSignature](https://apis.io/schemas/docusign/docusign-account-signature/)
+- [accountSignatureDefinition](https://apis.io/schemas/docusign/docusign-account-signature-definition/)
+- [accountSignaturesInformation](https://apis.io/schemas/docusign/docusign-account-signatures-information/)
+- [bccEmailArchive](https://apis.io/schemas/docusign/docusign-bcc-email-archive/)
+- [bccEmailArchiveHistoryList](https://apis.io/schemas/docusign/docusign-bcc-email-archive-history-list/)
+- [bccEmailArchiveList](https://apis.io/schemas/docusign/docusign-bcc-email-archive-list/)
+- [billingPlanInformation](https://apis.io/schemas/docusign/docusign-billing-plan-information/)
+- [billingPlanUpdateResponse](https://apis.io/schemas/docusign/docusign-billing-plan-update-response/)
+- [bulkSendBatchActionRequest](https://apis.io/schemas/docusign/docusign-bulk-send-batch-action-request/)
+- [bulkSendBatchStatus](https://apis.io/schemas/docusign/docusign-bulk-send-batch-status/)
+- [bulkSendBatchSummaries](https://apis.io/schemas/docusign/docusign-bulk-send-batch-summaries/)
+- [bulkSendResponse](https://apis.io/schemas/docusign/docusign-bulk-send-response/)
+- [bulkSendTestResponse](https://apis.io/schemas/docusign/docusign-bulk-send-test-response/)
+- [CancelResponse](https://apis.io/schemas/docusign/docusign-cancel-response/)
+- [connectHistoricalEnvelopeRepublish](https://apis.io/schemas/docusign/docusign-connect-historical-envelope-republish/)
+- [creditCardInformation](https://apis.io/schemas/docusign/docusign-credit-card-information/)
+- [delayedRouting](https://apis.io/schemas/docusign/docusign-delayed-routing/)
+- [DeployResponse](https://apis.io/schemas/docusign/docusign-deploy-response/)
+- [docGenFormFieldRequest](https://apis.io/schemas/docusign/docusign-doc-gen-form-field-request/)
+- [docGenFormFieldResponse](https://apis.io/schemas/docusign/docusign-doc-gen-form-field-response/)
+- [DomainsResponse](https://apis.io/schemas/docusign/docusign-domains-response/)
+- [downgradePlanUpdateResponse](https://apis.io/schemas/docusign/docusign-downgrade-plan-update-response/)
 - [DocuSign Envelope Schema](https://apis.io/schemas/docusign/docusign-envelope/)
-- [Agent](https://apis.io/schemas/docusign/docusign-esignature-agent/)
-- [Approve](https://apis.io/schemas/docusign/docusign-esignature-approve/)
-- [CarbonCopy](https://apis.io/schemas/docusign/docusign-esignature-carbon-copy/)
-- [CertifiedDelivery](https://apis.io/schemas/docusign/docusign-esignature-certified-delivery/)
-- [Checkbox](https://apis.io/schemas/docusign/docusign-esignature-checkbox/)
-- [CompositeTemplate](https://apis.io/schemas/docusign/docusign-esignature-composite-template/)
-- [CustomFields](https://apis.io/schemas/docusign/docusign-esignature-custom-fields/)
-- [DateSigned](https://apis.io/schemas/docusign/docusign-esignature-date-signed/)
-- [DateTab](https://apis.io/schemas/docusign/docusign-esignature-date-tab/)
-- [Decline](https://apis.io/schemas/docusign/docusign-esignature-decline/)
-- [Document](https://apis.io/schemas/docusign/docusign-esignature-document/)
-- [Editor](https://apis.io/schemas/docusign/docusign-esignature-editor/)
-- [EmailTab](https://apis.io/schemas/docusign/docusign-esignature-email-tab/)
-- [Envelope](https://apis.io/schemas/docusign/docusign-esignature-envelope/)
-- [EnvelopeDefinition](https://apis.io/schemas/docusign/docusign-esignature-envelope-definition/)
-- [EnvelopeDocument](https://apis.io/schemas/docusign/docusign-esignature-envelope-document/)
-- [EnvelopeDocumentsResult](https://apis.io/schemas/docusign/docusign-esignature-envelope-documents-result/)
-- [EnvelopeRecipientTabs](https://apis.io/schemas/docusign/docusign-esignature-envelope-recipient-tabs/)
-- [EnvelopeSummary](https://apis.io/schemas/docusign/docusign-esignature-envelope-summary/)
-- [EnvelopeTemplate](https://apis.io/schemas/docusign/docusign-esignature-envelope-template/)
-- [EnvelopeTemplateResults](https://apis.io/schemas/docusign/docusign-esignature-envelope-template-results/)
-- [EnvelopeUpdateSummary](https://apis.io/schemas/docusign/docusign-esignature-envelope-update-summary/)
-- [EnvelopesInformation](https://apis.io/schemas/docusign/docusign-esignature-envelopes-information/)
-- [ErrorDetails](https://apis.io/schemas/docusign/docusign-esignature-error-details/)
-- …and 23 more published on APIs.io
+- …and 101 more published on APIs.io
 
 #### JSON Structure (47)
 
@@ -405,43 +423,44 @@ Postman and Open Collection request collections.
 - [DocuSign Admin AccountBrands ContactSides API](https://apis.io/collections/docusign/open-docusign-contactsides-api/)
 - …and 107 more published on APIs.io
 
-#### Overlays (128)
+#### Overlays (150)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Docusign Accountbrands Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountbrands-api-phrasing-overlay/)
 - [Docusign Accountconsumerdisclosures Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountconsumerdisclosures-api-phrasing-overlay/)
 - [Docusign Accountcustomfields Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountcustomfields-api-phrasing-overlay/)
+- [Docusign Accountpasswordrules Api Certification Overlay](https://apis.io/overlays/docusign/docusign-accountpasswordrules-api-certification-overlay/)
 - [Docusign Accountpasswordrules Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountpasswordrules-api-phrasing-overlay/)
 - [Docusign Accountpermissionprofiles Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountpermissionprofiles-api-phrasing-overlay/)
+- [Docusign Accounts Api Certification Overlay](https://apis.io/overlays/docusign/docusign-accounts-api-certification-overlay/)
 - [Docusign Accounts Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accounts-api-phrasing-overlay/)
 - [Docusign Accountsealproviders Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountsealproviders-api-phrasing-overlay/)
 - [Docusign Accountsettingsexport Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountsettingsexport-api-phrasing-overlay/)
 - [Docusign Accountsettingsimport Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountsettingsimport-api-phrasing-overlay/)
 - [Docusign Accountsignatureproviders Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountsignatureproviders-api-phrasing-overlay/)
+- [Docusign Accountsignatures Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountsignatures-api-phrasing-overlay/)
 - [Docusign Accounttabsettings Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accounttabsettings-api-phrasing-overlay/)
 - [Docusign Accountwatermarks Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-accountwatermarks-api-phrasing-overlay/)
+- [Docusign Authentication Api Certification Overlay](https://apis.io/overlays/docusign/docusign-authentication-api-certification-overlay/)
 - [Docusign Authentication Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-authentication-api-phrasing-overlay/)
+- [Docusign Authorizations Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-authorizations-api-phrasing-overlay/)
+- [Docusign Bccemailarchive Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-bccemailarchive-api-phrasing-overlay/)
+- [Docusign Billing Plans Api Certification Overlay](https://apis.io/overlays/docusign/docusign-billing-plans-api-certification-overlay/)
 - [Docusign Billing Plans Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-billing-plans-api-phrasing-overlay/)
+- [Docusign Bulksend Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-bulksend-api-phrasing-overlay/)
 - [Docusign Chunkeduploads Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-chunkeduploads-api-phrasing-overlay/)
 - [Docusign Clickwraps Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-clickwraps-api-phrasing-overlay/)
 - [Docusign Closingstatuses Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-closingstatuses-api-phrasing-overlay/)
-- [Docusign Cloud Storage Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-cloud-storage-api-phrasing-overlay/)
-- [Docusign Cloudstorageproviders Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-cloudstorageproviders-api-phrasing-overlay/)
-- [Docusign Comments Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-comments-api-phrasing-overlay/)
-- [Docusign Connectconfigurations Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-connectconfigurations-api-phrasing-overlay/)
-- [Docusign Connectevents Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-connectevents-api-phrasing-overlay/)
-- [Docusign Connectsecret Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-connectsecret-api-phrasing-overlay/)
-- [Docusign Contacts Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-contacts-api-phrasing-overlay/)
-- [Docusign Contactsides Api Phrasing Overlay](https://apis.io/overlays/docusign/docusign-contactsides-api-phrasing-overlay/)
-- …and 103 more published on APIs.io
+- …and 125 more published on APIs.io
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Docusign — asyncapi rules](https://apis.io/rules/docusign/docusign-asyncapi-spectral-rules/)
 - [Docusign — jsonschema rules](https://apis.io/rules/docusign/docusign-jsonschema-spectral-rules/)
+- [Docusign API Rules](https://apis.io/rules/docusign/docusign-rules/)
 - [Docusign API Rules](https://apis.io/rules/docusign/docusign-spectral-rules/)
 
 #### Security (2)
@@ -481,12 +500,14 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.docusign.com/)
+- [Documentation](https://developers.docusign.com/)
 - [Getting started](https://developers.docusign.com/docs/esign-rest-api/quickstart/)
 - [Pricing](https://ecom.docusign.com/plans-and-pricing/esignature)
 - [Support](https://developers.docusign.com/support/)
 - [Changelog](https://developers.docusign.com/changelog?filter=)
 - [Blog](https://www.docusign.com/blog/developers)
 - [Security](https://www.docusign.com/trust/security)
+- [Trust centre](https://www.docusign.com/trust)
 - [Terms of service](https://www.docusign.com/company/terms-and-conditions/developers)
 - [Privacy policy](https://www.docusign.com/company/privacy-policy)
 - [GitHub](https://github.com/docusign)
@@ -494,18 +515,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 68.5** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 71.5** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 61.7 |
-| Contract quality | 68.9 |
+| Contract quality | 69.4 |
 | Contract governance | 13.6 |
-| Operational transparency | 55.3 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 75.0 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 34.0** — agent-ready
+**Agent readiness 35.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -516,9 +537,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -529,7 +550,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
-| Operation Distinctiveness | mostly (partial credit) |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
