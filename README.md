@@ -213,14 +213,14 @@ Everything profiled for Docusign is published on APIs.io rather than in this rep
 - [Docusign Cloud Storage API](https://apis.io/apis/docusign/docusign-cloud-storage-api/) — The CloudStorage resource provides methods that allow you to list files stored on your cloud storage provider.
 - [Docusign Custom Tabs API](https://apis.io/apis/docusign/docusign-custom-tabs-api/) — The CustomTabs resource provides methods that allow you create and manage custom tabs based on the existing DocuSign tabs. You can create a tab with…
 - [Docusign Form Groups API](https://apis.io/apis/docusign/docusign-form-groups-api/) — With the appropriate permissions, form administrators at your company can create form groups, or curated set of forms gathered from the association **form…
-- [Docusign Form Libraries API](https://apis.io/apis/docusign/docusign-form-libraries-api/) — The Form Libraries API from Docusign, for form libraries.
+- [Docusign Form Libraries API](https://apis.io/apis/docusign/docusign-form-libraries-api/) — The Form Libraries API from Docusign — 2 operation(s) for form libraries.
 - [Docusign Group Users API](https://apis.io/apis/docusign/docusign-group-users-api/) — The GroupUsers resource provides methods that allow you to manage the users in a group.
 - [Docusign Identity Providers API](https://apis.io/apis/docusign/docusign-identity-providers-api/) — Methods to get a list of identity providers.
-- [Docusign Identity Verifications API](https://apis.io/apis/docusign/docusign-identity-verifications-api/) — The Identity Verifications API from Docusign, for identity verifications.
+- [Docusign Identity Verifications API](https://apis.io/apis/docusign/docusign-identity-verifications-api/) — The Identity Verifications API from Docusign — 2 operation(s) for identity verifications.
 - [Docusign Property Types API](https://apis.io/apis/docusign/docusign-property-types-api/) — In the console, these are the values that can appear on a room's **Details** tab in the **Property type** field.
 - [Docusign Reserved Domains API](https://apis.io/apis/docusign/docusign-reserved-domains-api/) — Methods to get a list of reserved domains.
 - [Docusign Room Templates API](https://apis.io/apis/docusign/docusign-room-templates-api/) — You can use a room template to set the transaction side and task lists for rooms. For example, a broker can create a room template for agents to use. You…
-- [Docusign Task Statuses API](https://apis.io/apis/docusign/docusign-task-statuses-api/) — The Task Statuses API from Docusign, for task statuses.
+- [Docusign Task Statuses API](https://apis.io/apis/docusign/docusign-task-statuses-api/) — The Task Statuses API from Docusign — 1 operation(s) for task statuses.
 - [Docusign User Export API](https://apis.io/apis/docusign/docusign-user-export-api/) — Methods for exporting a user list.
 - [Docusign User Profiles API](https://apis.io/apis/docusign/docusign-user-profiles-api/) — The UserProfiles resource provides methods that allow you to manage a user's profile.
 - [Docusign Workflow Instance Management API](https://apis.io/apis/docusign/docusign-workflow-instance-management-api/) — Methods to get information about workflow instances.
@@ -286,15 +286,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Docusign Agentic Access](https://apis.io/agentic-access/docusign/docusign-agentic-access/)
 
-#### JSON Schema (126)
+#### JSON Schema (137)
 
 The data models the API reads and writes.
 
 - [accountBillingPlanResponse](https://apis.io/schemas/docusign/docusign-account-billing-plan-response/)
 - [accountIdentityVerificationResponse](https://apis.io/schemas/docusign/docusign-account-identity-verification-response/)
+- [accountSeals](https://apis.io/schemas/docusign/docusign-account-seals/)
 - [accountSignature](https://apis.io/schemas/docusign/docusign-account-signature/)
 - [accountSignatureDefinition](https://apis.io/schemas/docusign/docusign-account-signature-definition/)
 - [accountSignaturesInformation](https://apis.io/schemas/docusign/docusign-account-signatures-information/)
+- [apiRequestLogsResult](https://apis.io/schemas/docusign/docusign-api-request-logs-result/)
 - [bccEmailArchive](https://apis.io/schemas/docusign/docusign-bcc-email-archive/)
 - [bccEmailArchiveHistoryList](https://apis.io/schemas/docusign/docusign-bcc-email-archive-history-list/)
 - [bccEmailArchiveList](https://apis.io/schemas/docusign/docusign-bcc-email-archive-list/)
@@ -306,16 +308,14 @@ The data models the API reads and writes.
 - [bulkSendResponse](https://apis.io/schemas/docusign/docusign-bulk-send-response/)
 - [bulkSendTestResponse](https://apis.io/schemas/docusign/docusign-bulk-send-test-response/)
 - [CancelResponse](https://apis.io/schemas/docusign/docusign-cancel-response/)
+- [connectConfigResults](https://apis.io/schemas/docusign/docusign-connect-config-results/)
+- [connectCustomConfiguration](https://apis.io/schemas/docusign/docusign-connect-custom-configuration/)
+- [connectFailureFilter](https://apis.io/schemas/docusign/docusign-connect-failure-filter/)
 - [connectHistoricalEnvelopeRepublish](https://apis.io/schemas/docusign/docusign-connect-historical-envelope-republish/)
+- [connectLog](https://apis.io/schemas/docusign/docusign-connect-log/)
+- [connectLogs](https://apis.io/schemas/docusign/docusign-connect-logs/)
 - [creditCardInformation](https://apis.io/schemas/docusign/docusign-credit-card-information/)
-- [delayedRouting](https://apis.io/schemas/docusign/docusign-delayed-routing/)
-- [DeployResponse](https://apis.io/schemas/docusign/docusign-deploy-response/)
-- [docGenFormFieldRequest](https://apis.io/schemas/docusign/docusign-doc-gen-form-field-request/)
-- [docGenFormFieldResponse](https://apis.io/schemas/docusign/docusign-doc-gen-form-field-response/)
-- [DomainsResponse](https://apis.io/schemas/docusign/docusign-domains-response/)
-- [downgradePlanUpdateResponse](https://apis.io/schemas/docusign/docusign-downgrade-plan-update-response/)
-- [DocuSign Envelope Schema](https://apis.io/schemas/docusign/docusign-envelope/)
-- …and 101 more published on APIs.io
+- …and 112 more published on APIs.io
 
 #### JSON Structure (47)
 
